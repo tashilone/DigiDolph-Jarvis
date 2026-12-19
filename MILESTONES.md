@@ -1,0 +1,18 @@
+# DigiDolph Jarvis milestones
+
+Updated 2026-12-19 · Pre-release
+
+| ID | Milestone | Status |
+| --- | --- | --- |
+| M1 | Engineering controls | In development |
+| M2 | Conversational intelligence | Prototype |
+| M3 | Voice experience | Prototype |
+| M4 | Task planning and execution | Prototype |
+| M5 | Team coordination and business integrations | In development |
+| M6 | Software development | Prototype |
+| M7 | Device interaction | In development |
+| M8 | Creative production | Prototype |
+| M9 | Learning and recovery | Prototype |
+| M10 | Deployment and handover | In development |
+
+A prototype demonstrates part of a workflow. Each milestone stays open until its acceptance criteria are met.
