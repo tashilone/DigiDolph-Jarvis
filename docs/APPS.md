@@ -24,4 +24,13 @@ Save a fictional decision such as “Venue: garden”. Change it to “Venue: li
 
 ## Approvals
 
-A proposed task or an approval screen does not establish that work ran. Check for a result and its source. Persistent and time-limited approvals remain planned. The Lab does not confer owner authority.
+A proposed task or an approval screen does not establish that work ran. Check for a result and its source. Persistent and time-limited reviews are under development. The Lab does not confer owner authority.
+
+## Upcoming voice controls in source review
+
+These controls are unavailable in the current test release. Use this checklist only after receiving a verified candidate build.
+
+1. Open **Voice controls** and choose **Patient** for a three-second pause, **Natural** for 1.8 seconds or **Wait for Finish** for manual completion. A turn reaching the 25-second cap should return to the draft for review.
+2. Turn on **Edit transcript before sending**. Speak a fictional question, pause, then finish. Check the displayed words and correct errors before sending.
+3. On a supported Android phone, enable **local wake** while the app is visible. Say “Hey Jarvis” and pause. From another app, tap the notification or optional chip. Wait for the listening cue before speaking. Stop from the notification. The trial ends after one wake, device lock or at most one hour.
+4. For a verified reviewer, an eligible review can be recorded once, until a chosen time or until revoked. Repeats must match the original scope on that device. Review choices cannot extend account access or authorize execution.
