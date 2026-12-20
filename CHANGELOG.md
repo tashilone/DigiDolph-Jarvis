@@ -4,6 +4,17 @@
 
 Dates use Pakistan time. Entries describe private test builds and their verification status.
 
+## Unreleased · 2026-12-21 · Voice and conversation candidate
+
+The following changes are in source review. No new installer or account access is available from this entry.
+
+- Added longer pause settings, manual Finish and transcript review before submission.
+- Updated follow-up questions to keep the original topic and recent replies together. Added checks for corrected decisions and separation between threads.
+- Added an opt-in Android wake trial. Background activation requires tapping a notification or optional indicator. Phone recognition quality, battery use and audible replies still need measurement.
+- Added review-only controls for a single request, a custom end time or until revoked. These controls require verified reviewer access and do not execute operations.
+
+Simulated capture, conversation routing and local wake logic passed isolated checks. Device and deployment verification remain open.
+
 ## 0.1.17 · 2026-12-21 · Private Lab
 
 - Added an Android microphone check. A physical phone test confirmed that audio was detected and **Talk** worked.
