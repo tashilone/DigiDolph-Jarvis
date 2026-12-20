@@ -1,12 +1,12 @@
 # DigiDolph Jarvis milestones
 
-Updated 2026-12-19 · Pre-release
+Updated 2026-12-21 · Pre-release
 
 | ID | Milestone | Status |
 | --- | --- | --- |
 | M1 | Engineering controls | In development |
-| M2 | Conversational intelligence | Prototype |
-| M3 | Voice experience | Prototype |
+| M2 | Conversational intelligence | Lab testing |
+| M3 | Voice experience | Lab testing |
 | M4 | Task planning and execution | Prototype |
 | M5 | Team coordination and business integrations | In development |
 | M6 | Software development | Prototype |
@@ -16,3 +16,5 @@ Updated 2026-12-19 · Pre-release
 | M10 | Deployment and handover | In development |
 
 A prototype demonstrates part of a workflow. Each milestone stays open until its acceptance criteria are met.
+
+Lab testing means that a private build is available for evaluation. See the [app guide](docs/APPS.md) and [release notes](CHANGELOG.md) for tested behavior and open issues.
