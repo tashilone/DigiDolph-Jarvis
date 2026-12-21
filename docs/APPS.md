@@ -26,11 +26,12 @@ Save a fictional decision such as “Venue: garden”. Change it to “Venue: li
 
 A proposed task or an approval screen does not establish that work ran. Check for a result and its source. Persistent and time-limited reviews are under development. The Lab does not confer owner authority.
 
-## Upcoming voice controls in source review
+## Voice testing in 0.1.18
 
-These controls are unavailable in the current test release. Use this checklist only after receiving a verified candidate build.
+Use the connected private workspace with invented details. Mixed-language accuracy is still under evaluation.
 
 1. Open **Voice controls** and choose **Patient** for a three-second pause, **Natural** for 1.8 seconds or **Wait for Finish** for manual completion. A turn reaching the 25-second cap should return to the draft for review.
 2. Turn on **Edit transcript before sending**. Speak a fictional question, pause, then finish. Check the displayed words and correct errors before sending.
 3. On a supported Android phone, enable **local wake** while the app is visible. Say “Hey Jarvis” and pause. From another app, tap the notification or optional chip. Wait for the listening cue before speaking. Stop from the notification. The trial ends after one wake, device lock or at most one hour.
-4. For a verified reviewer, an eligible review can be recorded once, until a chosen time or until revoked. Repeats must match the original scope on that device. Review choices cannot extend account access or authorize execution.
+4. Try the same question in two new threads, once by voice and once by typing it exactly. Use the same fictional setup in each. If the transcript is wrong, edit it before sending. If a correct transcript still leads to an irrelevant reply, record that as an answer-quality issue.
+5. On a second registered device, change a fictional saved decision. Check whether the first device reflects the new value without a restart. Repeat after a temporary disconnect. Keep test examples free of personal and business data.
