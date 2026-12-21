@@ -4,16 +4,18 @@
 
 Dates use Pakistan time. Entries describe private test builds and their verification status.
 
-## Unreleased · 2026-12-21 · Voice and conversation candidate
+## 0.1.18 · 2026-12-22 · Private Lab
 
-The following changes are in source review. No new installer or account access is available from this entry.
+Android and Windows test packages were built and the matching private backend was deployed. The Android update retained its development signer. Windows publisher signing remains pending.
 
-- Added longer pause settings, manual Finish and transcript review before submission.
-- Updated follow-up questions to keep the original topic and recent replies together. Added checks for corrected decisions and separation between threads.
-- Added an opt-in Android wake trial. Background activation requires tapping a notification or optional indicator. Phone recognition quality, battery use and audible replies still need measurement.
-- Added review-only controls for a single request, a custom end time or until revoked. These controls require verified reviewer access and do not execute operations.
+- Added configurable pauses, manual Finish and an editable transcript before submission.
+- Added an opt-in Android wake trial for supported devices. Background activation uses a notification or optional indicator.
+- Tested previous-question recall, corrected decisions and continuity across synthetic sessions. Browser tests also covered consecutive turns and interruption.
+- Tested rejection of unauthorized reviews. The Lab remains restricted to invented data.
 
-Simulated capture, conversation routing and local wake logic passed isolated checks. Device and deployment verification remain open.
+### Known issues
+
+Physical Android feedback indicates that speech is still misheard and answers can be incoherent. Mixed-language recognition and multi-turn answer quality remain open. Browser trials measured 2.45 to 6.60 seconds from speech end to scheduled playback. Audible response time on a phone was not measured in these trials. The private test build has no production authorization.
 
 ## 0.1.17 · 2026-12-21 · Private Lab
 
