@@ -26,7 +26,17 @@ Save a fictional decision such as “Venue: garden”. Change it to “Venue: li
 
 A proposed task or an approval screen does not establish that work ran. Check for a result and its source. Persistent and time-limited reviews are under development. The Lab does not confer owner authority.
 
-## Voice testing in 0.1.18
+## Android voice testing in 0.1.19
+
+1. Keep the private connection active and install the update over the existing app. Preserve the test account and app data. Confirm **0.1.19** in Settings.
+2. Base provisions after sign-in. For mixed English and Urdu, open **Chat → Voice controls → Input → Phone · Small** and confirm the separate 190 MB download. Wait until it finishes.
+3. Choose **Speech → Auto** and enable **Edit transcript before sending**. Tap **Talk**. For mostly Urdu speech, compare **Speech → Urdu** on the same phrase. For mostly English, compare **English**.
+4. Try a fictional request such as “Draft a reminder for the design review on Friday at three. Don’t send it.” Check the transcript before sending it to the chat. Then say “Friday nahi, Monday at four. Make it shorter.” Check that the draft still names the design review, uses Monday at four and stays unsent.
+5. If the transcript is correct but the reply is wrong, repeat the same exchange by typing in a fresh thread. If the text is right but playback is missing, record that separately. Use fictional examples only.
+
+Small performed better on generated mixed-language clips but was slower. Compare Base on the same phone before choosing a default. Background wake, battery use, Urdu accuracy and time to audible playback still need physical checks.
+
+## Pause controls and cross-device tests
 
 Use the connected private workspace with invented details. Mixed-language accuracy is still under evaluation.
 
