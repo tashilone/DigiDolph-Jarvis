@@ -4,6 +4,18 @@
 
 Dates use Pakistan time. Entries describe private test builds and their verification status.
 
+## 0.1.19 · 2026-12-22 · Private Lab
+
+The signed Android update and matching private service are available for physical testing. Both Android and Windows installer downloads matched the build records.
+
+- Android now supports on-device speech recognition with multilingual Base and Small packs. The app downloads the signed model separately. Tests covered interrupted transfers and rejection of corrupt or expired packs.
+- Updated follow-up handling for corrected times and event names. Added tests for Roman Urdu date expressions and mixed-language calculations.
+- All 12 synthetic text turns completed through the deployed app. Three consecutive service voice trials passed, including a correction from a second device. A test session and saved decision survived a service restart.
+
+### What still needs testing
+
+On generated mixed-language recordings, Small made fewer errors than Base and took longer. Both struggled with Urdu. Server trials measured about 4.2–4.4 seconds to the first audio frame. Phone transcription accuracy and time to audible playback still need physical testing. Owner access and production use remain unavailable.
+
 ## 0.1.18 · 2026-12-22 · Private Lab
 
 Android and Windows test packages were built and the matching private backend was deployed. The Android update retained its development signer. Windows publisher signing remains pending.
