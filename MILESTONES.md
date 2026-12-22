@@ -1,6 +1,6 @@
 # DigiDolph Jarvis milestones
 
-Updated 2026-12-21 · Pre-release
+Updated 2026-12-22 · Pre-release
 
 | ID | Milestone | Status |
 | --- | --- | --- |
@@ -14,6 +14,8 @@ Updated 2026-12-21 · Pre-release
 | M8 | Creative production | Prototype |
 | M9 | Learning and recovery | Prototype |
 | M10 | Deployment and handover | In development |
+
+**Private Lab 0.1.19** advances M2 and M3. Deployed tests covered corrected drafts and consecutive spoken replies. The next step is to compare the two multilingual speech packs on a physical phone and check whether replies preserve the speaker’s meaning across turns. Both milestones remain open.
 
 A prototype demonstrates part of a workflow. Each milestone stays open until its acceptance criteria are met.
 
